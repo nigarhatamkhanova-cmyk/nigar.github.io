@@ -190,10 +190,11 @@ h3 { line-height: 1.25; }
 }
 .hero-portrait img {
   width: 78%;
-  height: auto;
+  height: 78%;
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 34%;
   mix-blend-mode: multiply;
 }
 .portrait-note {
@@ -724,13 +725,14 @@ body.modal-open { overflow: hidden; }
   height: 112px;
   display: grid;
   place-items: center;
+  position: relative;
   margin-bottom: 20px;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 50%;
   background: #f1eadb;
 }
-.contact-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.contact-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 34%; }
 .contact-card h2 { margin: 6px 0; font-size: 1.6rem; }
 .contact-card > p:not(.eyebrow) { color: var(--muted); }
 .contact-links { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
