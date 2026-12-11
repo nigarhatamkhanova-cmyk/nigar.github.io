@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#ecdcd7"/>
+  <rect x="180" y="135" width="540" height="330" rx="30" fill="#fffdf8"/>
+  <text x="450" y="270" text-anchor="middle" font-family="Arial" font-size="92" font-weight="700" fill="#d93438">AND · NOT · OR</text>
+  <text x="450" y="350" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" letter-spacing="6" fill="#716d66">LOGIC GATES PLACEHOLDER</text>
+</svg>

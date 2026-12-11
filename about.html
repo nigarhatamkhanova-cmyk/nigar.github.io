@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get to know Nigar Hatamkhanova through an interactive LEGO story.">
+  <title>About | Nigar Hatamkhanova</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/lego-parallax.js" defer></script>
+  <script src="js/scroll-reveal.js" defer></script>
+  <script src="js/game.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BUILD<span>MY</span>WORLD</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a><a class="active" href="about.html">About</a>
+      <a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main class="page-main about-page">
+    <section class="about-intro">
+      <p class="eyebrow">A LITTLE ABOUT ME</p>
+      <h1>Getting to know <span>Nigar.</span></h1>
+      <div class="content-card story-card">
+        <h2>My story</h2>
+        <p>Hi! I’m Nigar, a Computer Engineering student at ADA University, exploring the intersection of technology, logic, and creativity as I grow through university life. Building with LEGO has always been a favorite way for me to unwind and turn complex ideas into something tangible, piece by piece. Drawing is another outlet close to me; sketching lets me capture visuals and moods that words sometimes can’t explain. Music is a constant companion throughout my day—I enjoy jumping across different genres depending on how I’m feeling or what I’m working on. And whenever I have free time to recharge, you’ll likely find me watching a good movie, stepping into different worlds and taking a breather from my screen.</p>
+      </div>
+    </section>
+    <section class="story-game" id="story-game" aria-labelledby="story-game-heading">
+      <div class="section-heading">
+        <p class="eyebrow">THE INTERACTIVE EXPERIENCE</p>
+        <h2 id="story-game-heading">Build My Story</h2>
+        <p>Discover five parts of my world by unlocking each LEGO brick.</p>
+      </div>
+      <div class="story-progress">
+        <div class="progress-line" role="progressbar" aria-label="Story bricks completed" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+          <span id="progress-fill"></span>
+        </div>
+        <p class="progress-label"><span id="progress-count">0/5</span> bricks discovered</p>
+      </div>
+      <div class="story-stage" id="story-stage" aria-label="LEGO staircase game">
+        <div class="story-platform" aria-hidden="true"></div>
+        <div class="story-brick story-brick-red" data-stage="0"><span>01</span><b>MEET NIGAR</b></div>
+        <div class="story-brick story-brick-yellow" data-stage="1"><span>02</span><b>EDUCATION</b></div>
+        <div class="story-brick story-brick-blue" data-stage="2"><span>03</span><b>INTERESTS</b></div>
+        <div class="story-brick story-brick-pink" data-stage="3"><span>04</span><b>EXPERIENCE</b></div>
+        <div class="story-brick story-brick-red story-brick-final" data-stage="4"><span>05</span><b>MY SKILLS</b></div>
+        <div class="story-minifigure" id="story-minifigure" aria-hidden="true">
+          <div class="minifigure-head"><span class="minifigure-eye minifigure-eye-left"></span><span class="minifigure-eye minifigure-eye-right"></span><span class="minifigure-smile"></span></div>
+          <div class="minifigure-neck"></div>
+          <div class="minifigure-arm minifigure-arm-left"><span class="minifigure-hand"></span></div>
+          <div class="minifigure-arm minifigure-arm-right"><span class="minifigure-hand"></span></div>
+          <div class="minifigure-torso"><span class="torso-collar"></span><span class="torso-badge"></span><span class="torso-pocket"></span></div>
+          <div class="minifigure-leg minifigure-leg-left"></div>
+          <div class="minifigure-leg minifigure-leg-right"></div>
+        </div>
+      </div>
+      <div class="story-controls" aria-label="Story controls">
+        <button class="story-control" id="story-left" type="button" aria-label="Walk left">← LEFT</button>
+        <button class="story-control" id="story-up" type="button" aria-label="Jump to the next brick">↑ UP</button>
+        <button class="story-control story-control-action" id="story-open" type="button" aria-label="Open story">A OPEN</button>
+        <button class="story-control" id="story-right" type="button" aria-label="Walk right">RIGHT →</button>
+      </div>
+      <p class="control-hint">Use ← and → to walk, ↑ to jump, and A to open a brick.</p>
+      <article class="story-panel" id="story-panel" aria-live="polite">
+        <p class="eyebrow">YOUR FIRST BRICK IS READY</p>
+        <h3>Walk to “Meet Nigar” and press A to begin.</h3>
+        <p>Each brick reveals a chapter. Answer a short question to unlock the next one.</p>
+      </article>
+      <section class="completion hidden" id="completion" aria-live="polite">
+        <div class="completion-confetti" id="completion-confetti" aria-hidden="true"></div>
+        <p class="eyebrow">JOURNEY COMPLETE</p>
+        <h2>You built my world.</h2>
+        <p>Every brick tells a story. Thank you for discovering mine.</p>
+        <div class="completion-actions">
+          <a class="button" href="projects.html">Explore my projects</a>
+          <button class="button button-light" id="play-again" type="button">Play again</button>
+        </div>
+      </section>
+    </section>
+    <div class="game-actions">
+      <button class="button button-light" id="reset-game" type="button">Reset journey</button>
+    </div>
+  </main>
+  <footer><span>Built Brick by Brick.</span><a href="https://github.com/nigarhatamkhanova-cmyk" target="_blank" rel="noreferrer">GitHub ↗</a><small>© 2026 Nigar Hatamkhanova</small></footer>
+</body>
+</html>

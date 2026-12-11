@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Nigar Hatamkhanova, Computer Engineering student at ADA University.">
+  <title>Projects | Nigar Hatamkhanova</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/lego-parallax.js" defer></script>
+  <script src="js/scroll-reveal.js" defer></script>
+  <script src="js/projects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BUILD<span>MY</span>WORLD</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a><a href="about.html">About</a>
+      <a class="active" href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main class="page-main projects-page">
+    <section class="page-intro">
+      <p class="eyebrow">MY WORK</p>
+      <h1>Projects I've <span>built.</span></h1>
+    </section>
+    <div class="project-grid">
+      <article class="project-card" id="logic-gates">
+        <a class="project-visual project-visual-yellow" href="#logic-gates" data-project-open="logic-gates" aria-label="View Logic Gates project details">
+          <img src="assets/images/logic-gates.jpeg" width="1024" height="768" alt="Logic Gates project image" loading="lazy">
+        </a>
+        <div class="project-card-content">
+          <p class="eyebrow">SITE 1101 · TEAM 28</p>
+          <h2>Logic Gates</h2>
+          <p>In this project, I learned and built logic gates: AND, NOT, OR. My responsibilities included explaining the construction and editing the video.</p>
+          <div class="project-actions">
+            <button class="text-link project-details" type="button" data-project-open="logic-gates">Project details <span aria-hidden="true">→</span></button>
+            <a href="https://www.youtube.com/watch?v=xlB8bjCHlRU&amp;t=194s" target="_blank" rel="noreferrer">Watch project video ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card" id="hour-of-ai">
+        <a class="project-visual project-visual-pink" href="#hour-of-ai" data-project-open="hour-of-ai" aria-label="View Hour of AI project details">
+          <img src="assets/images/hour-of-ai.png" width="1045" height="768" alt="Hour of AI project image" loading="lazy">
+        </a>
+        <div class="project-card-content">
+          <p class="eyebrow">HOUR OF CODE / AI</p>
+          <h2>Hour of AI</h2>
+          <p>I explained the random algorithm and took an active part in the Hour of AI session. I learned to explain concepts clearly and make activities engaging.</p>
+          <div class="project-actions">
+            <button class="text-link project-details" type="button" data-project-open="hour-of-ai">Project details <span aria-hidden="true">→</span></button>
+            <a href="https://www.youtube.com/watch?v=fPgjDA2SlWQ" target="_blank" rel="noreferrer">Watch project video ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card" id="robotics">
+        <a class="project-visual project-visual-red" href="#robotics" data-project-open="robotics" aria-label="View Robotics project details">
+          <img src="assets/images/robotics.jpeg" width="1206" height="593" alt="LEGO Robotics project image" loading="lazy">
+        </a>
+        <div class="project-card-content">
+          <p class="eyebrow">TEAM 28</p>
+          <h2>Robotics</h2>
+          <p>I built and coded a LEGO robot that uses a light sensor to follow a dark line on a light surface. I learned how sensor values, code adjustments, and calibration guide a robot.</p>
+          <div class="project-actions">
+            <button class="text-link project-details" type="button" data-project-open="robotics">Project details <span aria-hidden="true">→</span></button>
+            <a href="https://www.youtube.com/watch?v=bM6X9_57TtU" target="_blank" rel="noreferrer">Watch project video ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+      <button class="modal-close" type="button" aria-label="Close project details">×</button>
+      <img class="modal-image" id="project-modal-image" src="" alt="">
+      <p class="eyebrow" id="project-modal-eyebrow"></p>
+      <h2 id="project-modal-title"></h2>
+      <p id="project-modal-copy"></p>
+      <a class="button" id="project-modal-link" href="#" target="_blank" rel="noreferrer">Watch project video ↗</a>
+    </section>
+  </div>
+  <footer><span>Built Brick by Brick.</span><a href="https://github.com/nigarhatamkhanova-cmyk" target="_blank" rel="noreferrer">GitHub ↗</a><small>© 2026 Nigar Hatamkhanova</small></footer>
+</body>
+</html>

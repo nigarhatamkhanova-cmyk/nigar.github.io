@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#efe7c7"/>
+  <rect x="180" y="135" width="540" height="330" rx="30" fill="#fffdf8"/>
+  <circle cx="450" cy="275" r="92" fill="#efc84a"/>
+  <text x="450" y="292" text-anchor="middle" font-family="Arial" font-size="92" font-weight="700" fill="#242321">AI</text>
+  <text x="450" y="390" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" letter-spacing="6" fill="#716d66">HOUR OF AI PLACEHOLDER</text>
+</svg>
