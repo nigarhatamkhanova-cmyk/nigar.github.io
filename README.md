@@ -23,4 +23,4 @@ The profile illustration and project images are stored in `assets/images/`. The 
 Push the project to a GitHub repository, then open Settings → Pages and select the deployment source according to your repository setup.
 
 ## Note
-The About page stores unlocked story progress in the browser's localStorage. Use **Reset journey** to clear the saved game progress.
+The About page stores unlocked story progress in the browser's localStorage. Use **Reset journey** to clear the saved game progress. 
